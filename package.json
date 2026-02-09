@@ -1,0 +1,13 @@
+{
+  "name": "heavy-guard-employee-manager",
+  "version": "1.0.0",
+  "description": "Employee Management Agent for a web & app development company",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test src/tests/*.test.js"
+  },
+  "keywords": ["employee", "management", "agent"],
+  "license": "MIT"
+}
